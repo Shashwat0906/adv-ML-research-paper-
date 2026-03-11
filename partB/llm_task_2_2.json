@@ -1,0 +1,68 @@
+{
+  "student_declaration": "I declare that all LLM interactions for this task have been logged honestly. The conceptual decisions (choice of ablation components, failure mode identification, interpretation of results) are my own.",
+  "student_verification": "I have verified that this file contains all LLM interactions used for this task and that all required fields are complete.",
+  "interactions": [
+    {
+      "interaction_id": 1,
+      "task_tag": "Task 2.2",
+      "prompt": "How can I implement a simplified grammar model with root and part filters using scikit-learn?",
+      "response_summary": "LLM suggested using separate LinearSVMs for root and each part region.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A \u2014 no code was copied verbatim. All code was written with understanding of the concepts and adapted for this project.",
+      "llm_tool": "Claude (Anthropic)",
+      "timestamp": "2026-03-12"
+    },
+    {
+      "interaction_id": 2,
+      "task_tag": "Task 2.2",
+      "prompt": "How do I implement deformation cost modeling for part placement?",
+      "response_summary": "LLM explained quadratic penalty on displacement from anchor positions.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A \u2014 no code was copied verbatim. All code was written with understanding of the concepts and adapted for this project.",
+      "llm_tool": "Claude (Anthropic)",
+      "timestamp": "2026-03-12"
+    },
+    {
+      "interaction_id": 3,
+      "task_tag": "Task 2.2",
+      "prompt": "How do I implement the OR-node subtype mechanism for face parts?",
+      "response_summary": "LLM explained creating mirrored part regions and taking max score.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A \u2014 no code was copied verbatim. All code was written with understanding of the concepts and adapted for this project.",
+      "llm_tool": "Claude (Anthropic)",
+      "timestamp": "2026-03-12"
+    },
+    {
+      "interaction_id": 4,
+      "task_tag": "Task 2.2",
+      "prompt": "How should I implement occlusion-aware scoring?",
+      "response_summary": "LLM described detecting low-energy regions and down-weighting affected parts.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A \u2014 no code was copied verbatim. All code was written with understanding of the concepts and adapted for this project.",
+      "llm_tool": "Claude (Anthropic)",
+      "timestamp": "2026-03-12"
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "prompt": "How can I implement a simplified grammar model with root and part filters using scikit-learn?",
+      "reason_for_selection": "This prompt was important for understanding and implementing the Task 2.2 requirements."
+    },
+    {
+      "rank": 2,
+      "prompt": "How do I implement deformation cost modeling for part placement?",
+      "reason_for_selection": "This prompt was important for understanding and implementing the Task 2.2 requirements."
+    },
+    {
+      "rank": 3,
+      "prompt": "How do I implement the OR-node subtype mechanism for face parts?",
+      "reason_for_selection": "This prompt was important for understanding and implementing the Task 2.2 requirements."
+    },
+    {
+      "rank": 4,
+      "prompt": "How should I implement occlusion-aware scoring?",
+      "reason_for_selection": "This prompt was important for understanding and implementing the Task 2.2 requirements."
+    }
+  ]
+}

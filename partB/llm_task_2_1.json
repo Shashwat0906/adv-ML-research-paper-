@@ -1,0 +1,38 @@
+{
+  "student_declaration": "I declare that all LLM interactions for this task have been logged honestly. The conceptual decisions (choice of ablation components, failure mode identification, interpretation of results) are my own.",
+  "student_verification": "I have verified that this file contains all LLM interactions used for this task and that all required fields are complete.",
+  "interactions": [
+    {
+      "interaction_id": 1,
+      "task_tag": "Task 2.1",
+      "prompt": "What toy dataset would be appropriate for reproducing a grammar-based object detection model?",
+      "response_summary": "LLM suggested Olivetti Faces as analogous to person detection with natural part structure.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A \u2014 no code was copied verbatim. All code was written with understanding of the concepts and adapted for this project.",
+      "llm_tool": "Claude (Anthropic)",
+      "timestamp": "2026-03-12"
+    },
+    {
+      "interaction_id": 2,
+      "task_tag": "Task 2.1",
+      "prompt": "How should I set up HOG feature extraction for face images to match the paper's approach?",
+      "response_summary": "LLM recommended 8x8 pixel cells, 9 orientations, L2-Hys normalization.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A \u2014 no code was copied verbatim. All code was written with understanding of the concepts and adapted for this project.",
+      "llm_tool": "Claude (Anthropic)",
+      "timestamp": "2026-03-12"
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "prompt": "What toy dataset would be appropriate for reproducing a grammar-based object detection model?",
+      "reason_for_selection": "This prompt was important for understanding and implementing the Task 2.1 requirements."
+    },
+    {
+      "rank": 2,
+      "prompt": "How should I set up HOG feature extraction for face images to match the paper's approach?",
+      "reason_for_selection": "This prompt was important for understanding and implementing the Task 2.1 requirements."
+    }
+  ]
+}

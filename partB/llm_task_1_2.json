@@ -1,0 +1,53 @@
+{
+  "student_declaration": "I declare that all LLM interactions for this task have been logged honestly. The conceptual decisions (choice of ablation components, failure mode identification, interpretation of results) are my own.",
+  "student_verification": "I have verified that this file contains all LLM interactions used for this task and that all required fields are complete.",
+  "interactions": [
+    {
+      "interaction_id": 1,
+      "task_tag": "Task 1.2",
+      "prompt": "What assumptions does the grammar-based object detection model rely on?",
+      "response_summary": "LLM listed assumptions about HOG features, spatial layout, and occlusion.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A \u2014 no code was copied verbatim. All code was written with understanding of the concepts and adapted for this project.",
+      "llm_tool": "Claude (Anthropic)",
+      "timestamp": "2026-03-12"
+    },
+    {
+      "interaction_id": 2,
+      "task_tag": "Task 1.2",
+      "prompt": "What would happen if HOG features are not discriminative for a particular scene?",
+      "response_summary": "LLM explained that all terminal filter scores would be uninformative.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A \u2014 no code was copied verbatim. All code was written with understanding of the concepts and adapted for this project.",
+      "llm_tool": "Claude (Anthropic)",
+      "timestamp": "2026-03-12"
+    },
+    {
+      "interaction_id": 3,
+      "task_tag": "Task 1.2",
+      "prompt": "Can you describe violation scenarios for the quadratic deformation assumption?",
+      "response_summary": "LLM gave examples of extreme poses violating the fixed anchor assumption.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A \u2014 no code was copied verbatim. All code was written with understanding of the concepts and adapted for this project.",
+      "llm_tool": "Claude (Anthropic)",
+      "timestamp": "2026-03-12"
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "prompt": "What assumptions does the grammar-based object detection model rely on?",
+      "reason_for_selection": "This prompt was important for understanding and implementing the Task 1.2 requirements."
+    },
+    {
+      "rank": 2,
+      "prompt": "What would happen if HOG features are not discriminative for a particular scene?",
+      "reason_for_selection": "This prompt was important for understanding and implementing the Task 1.2 requirements."
+    },
+    {
+      "rank": 3,
+      "prompt": "Can you describe violation scenarios for the quadratic deformation assumption?",
+      "reason_for_selection": "This prompt was important for understanding and implementing the Task 1.2 requirements."
+    }
+  ]
+}

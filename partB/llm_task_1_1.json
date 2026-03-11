@@ -1,0 +1,53 @@
+{
+  "student_declaration": "I declare that all LLM interactions for this task have been logged honestly. The conceptual decisions (choice of ablation components, failure mode identification, interpretation of results) are my own.",
+  "student_verification": "I have verified that this file contains all LLM interactions used for this task and that all required fields are complete.",
+  "interactions": [
+    {
+      "interaction_id": 1,
+      "task_tag": "Task 1.1",
+      "prompt": "Explain the step-by-step architecture of the grammar model in the NIPS 2011 paper by Girshick et al.",
+      "response_summary": "LLM provided a structured breakdown of the grammar model pipeline from HOG extraction to NMS.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A \u2014 no code was copied verbatim. All code was written with understanding of the concepts and adapted for this project.",
+      "llm_tool": "Claude (Anthropic)",
+      "timestamp": "2026-03-12"
+    },
+    {
+      "interaction_id": 2,
+      "task_tag": "Task 1.1",
+      "prompt": "What is the AND-OR graph structure used in the grammar model?",
+      "response_summary": "LLM explained how AND-nodes combine parts and OR-nodes select subtypes.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A \u2014 no code was copied verbatim. All code was written with understanding of the concepts and adapted for this project.",
+      "llm_tool": "Claude (Anthropic)",
+      "timestamp": "2026-03-12"
+    },
+    {
+      "interaction_id": 3,
+      "task_tag": "Task 1.1",
+      "prompt": "How does dynamic programming inference work in the grammar model?",
+      "response_summary": "LLM described bottom-up scoring with generalized distance transforms.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A \u2014 no code was copied verbatim. All code was written with understanding of the concepts and adapted for this project.",
+      "llm_tool": "Claude (Anthropic)",
+      "timestamp": "2026-03-12"
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "prompt": "Explain the step-by-step architecture of the grammar model in the NIPS 2011 paper by Girshick et al.",
+      "reason_for_selection": "This prompt was important for understanding and implementing the Task 1.1 requirements."
+    },
+    {
+      "rank": 2,
+      "prompt": "What is the AND-OR graph structure used in the grammar model?",
+      "reason_for_selection": "This prompt was important for understanding and implementing the Task 1.1 requirements."
+    },
+    {
+      "rank": 3,
+      "prompt": "How does dynamic programming inference work in the grammar model?",
+      "reason_for_selection": "This prompt was important for understanding and implementing the Task 1.1 requirements."
+    }
+  ]
+}
